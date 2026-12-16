@@ -1,0 +1,2 @@
+Model,Number_of_Features,Accuracy,Phishing_Precision,Phishing_Recall,Phishing_F1
+Reduced LightGBM,8,0.9977482261970515,0.9993507790651218,0.9953740549144449,0.9973584529505582

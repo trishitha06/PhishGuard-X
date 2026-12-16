@@ -1,0 +1,3 @@
+Model,Features,Accuracy,Phishing_Precision,Phishing_Recall,Phishing_F1
+LightGBM - With HTTPS,8,0.9977,0.9995,0.9951,0.9973
+LightGBM - Without HTTPS,7,0.9964,0.9981,0.9933,0.9957

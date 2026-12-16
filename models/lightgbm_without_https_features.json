@@ -1,0 +1,9 @@
+[
+    "NoOfOtherSpecialCharsInURL",
+    "DomainLength",
+    "LetterRatioInURL",
+    "URLLength",
+    "NoOfDegitsInURL",
+    "DegitRatioInURL",
+    "NoOfSubDomain"
+]
